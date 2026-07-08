@@ -1,6 +1,6 @@
-# Energy Prediction System (PID)
+# Energy Prediction System
 
-Predict Indonesia's electricity demand (kWh per capita) using data from **PLN**, **IEA**, and **WeatherAPI**.
+Predict Indonesia's electricity demand (kWh per capita) using data from **PLN**, **IEA (International Energy Agency)**, and **WeatherAPI**.
 
 ## Architecture
 
