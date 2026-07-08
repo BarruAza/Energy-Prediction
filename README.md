@@ -103,10 +103,3 @@ PROJECT/
 See `.env.example` or `docker-compose.yml` for required variables:
 `POSTGRES_USER`, `POSTGRES_PASSWORD`, `POSTGRES_DB`, `DATABASE_URL`,
 `WEATHER_API_KEY`, `WEATHER_CITY`, `IEA_CSV_PATH`, etc.
-
-## Access Adminer
-
-```
-http://localhost:8080
-Server: db | User: barru | Password: password123 | DB: energydb
-```
